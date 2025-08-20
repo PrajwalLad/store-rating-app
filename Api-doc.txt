@@ -1,0 +1,35 @@
+This is api documentation for the backend.
+
+Auth
+
+POST /auth/signup (Normal User)   - DONE
+
+POST /auth/login		  - DONE
+
+POST /auth/logout		  - DONE
+
+PATCH /auth/update-password	  - DONE
+
+Admin
+
+POST /admin/users → add normal/admin users 	   - DONE
+
+POST /admin/stores → add stores			   - DONE
+
+GET /admin/dashboard → counts of users, stores, ratings	- DONE
+
+GET /admin/users → list all users (filter/sort)	   - DONE
+
+GET /admin/stores → list all stores (filter/sort)  - DONE
+
+Normal User
+
+GET /stores → list/search stores	- DONE	//This is same for both normal and store owner
+
+POST /ratings/:storeId → submit rating	- DONE
+
+PATCH /ratings/:storeId → update rating	- DONE
+
+Store Owner
+
+GET /owner/dashboard → list users who rated + average rating  - DONE
